@@ -25,7 +25,8 @@ This project analyzes startup success based on funding, sector, and growth patte
 - Power BI Dashboard (.pbix)  
 - Dataset (CSV)  
 - Project Report  
-- Dashboard Screenshot  
+- Dashboard Screenshot
+- eda files 
 
 ## 📌 Author
-Your Name
+Shifali
