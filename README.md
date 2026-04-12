@@ -19,14 +19,11 @@ This project analyzes startup success based on funding, sector, and growth patte
 ## 🛠 Tools Used
 - Power BI  
 - Excel  
-- Python  
 
 ## 📁 Files Included
 - Power BI Dashboard (.pbix)  
 - Dataset (CSV)  
-- Project Report  
 - Dashboard Screenshot
-- eda files 
 
 ## 📌 Author
 Shifali
